@@ -1,5 +1,3 @@
-I build and measure biomedical systems: simulators with known ground truth, ECG models small enough for a microcontroller, and the silicon that runs them.
+I work where biomedical modelling meets machine learning: in silico physiology and digital twins of the body, efficient inference at the edge through quantization and fixed-point math, and the theory of self-improving systems, from recursive self-improvement to autopoiesis.
 
-Every repository is measured against a baseline and beats it: 43% lower error than the standard fingerprint model, 15.5x over scalar code, a five-class classifier at a third of an accuracy point.
-
-I also work on the theory of self-improving systems: recursive self-improvement, autopoiesis, and what a machine that reshapes its own organization would have to get right.
+Several projects here beat their standard baselines: 43% lower error than a fingerprint model, 15.5x over scalar code, a five-class classifier at a third of an accuracy point.
